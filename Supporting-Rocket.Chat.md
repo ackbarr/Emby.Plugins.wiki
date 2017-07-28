@@ -1,14 +1,16 @@
-**Background**
+
+## Background
 Rocket.Chat is an open source chat platform similar to Slack. It uses a webhook system similar to slack and the Emby.Notification.Slack plugin can work with Rocket.Chat using an [incoming webhook script](https://rocket.chat/docs/administrator-guides/integrations/). 
 
 Scripts are written in ECMASCript 6 and are designed to accept XML or JSON payloads and transform them into native rocket.chat message objects. Since the Slack and Rocket.Chat message formats are so similar, the script to accept an Emby notification designed for Slack and converting it into a Rocket.Chat message is very simple. If you use the sample script below, the only Emby plugin setting that has any impact is the *Slack Incoming Webhook URI* value, which should be set to the rocket.chat generated Webhook value.
 
-**Emby Plugin Settings**
-*Slack Incoming Webhook URI* - use the rocket.chat webhook value
-*Message Channel* - **ignored** The rocket.chat webhook controls the destination channel
-*Emoji* - **ignored** The script below uses the author icon defined in the rocket.chat webhook.
-*Slack Username* - **ignored** The sample script below uses the author name defined in the rocket.chat webhook
-**Webhook Script**
+## Emby Plugin Settings
+* *Slack Incoming Webhook URI* - use the rocket.chat webhook value
+* *Message Channel* - **ignored** The rocket.chat webhook controls the destination channel
+* *Emoji* - **ignored** The script below uses the author icon defined in the rocket.chat webhook.
+* *Slack Username* - **ignored** The sample script below uses the author name defined in the rocket.chat webhook
+
+## Webhook Script
     /* exported Script */
     /* globals console, _, s */
     
