@@ -1,0 +1,2 @@
+# Background
+[Mattermost](https://about.mattermost.com/) is a private cloud Slack alternative that supports many different platforms. Once I have tested the Emby.Notifications.Slack plugin within Mattermost I will add more details here.
