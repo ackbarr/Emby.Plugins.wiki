@@ -8,6 +8,6 @@
 * *Slack Username* - Used as the username of the bot in discord.
 
 **Additional Information:**
-https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks
+https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks  
 https://discordapp.com/developers/docs/resources/webhook
 
